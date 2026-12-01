@@ -13,9 +13,9 @@ I build production systems in Rust and on-chain — distributed infrastructure, 
 
 ## Contact
 
-- Email: baysao@gmail.com
-- Site: https://baysao.info
-- LinkedIn: https://linkedin.com/in/baysao
-- Twitter: https://twitter.com/baysao
+- Email: [baysao@gmail.com](mailto:baysao@gmail.com)
+- Site: [baysao.info](https://baysao.info)
+- LinkedIn: [linkedin.com/in/baysao](https://linkedin.com/in/baysao)
+- Twitter: [@baysao](https://twitter.com/baysao)
 
 Open to senior systems / infra / blockchain roles and consulting. Reach out by email.
