@@ -7,7 +7,6 @@ I build production systems in Rust and on-chain — distributed infrastructure, 
 ## Projects
 
 - **vtradingview** — hosted TradeX on Rust: Axum server, Google sign-in, multi-user workspaces, Tauri 2 desktop app. Start here if you want a self-hosted charting terminal.
-- **open-source-tradingview** — self-hosted TradingView alternative with Pine Script, order flow, and Rust/WASM charts.
 - **rwa** — infrastructure for issuing, custodying, and servicing tokenized urban & infrastructure bonds on Stellar Soroban.
 - **WeChain** — private blockchain Layer 1 for the AN PHÚ holding ecosystem: shared settlement and asset tokenization on a private Stellar network.
 - **HotCarMint** — vehicle NFT tokenization on Base L2 with atomic-swap smart contracts.
