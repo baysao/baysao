@@ -1,14 +1,17 @@
 # Victor Tran
 
-Senior systems engineer: high-availability infra, blockchain Layer 2, AI agent tooling.
+Senior Fullstack Engineer: high-availability infra, blockchain Layer 2, AI agent tooling.
 
-I build production systems in Rust and on-chain — distributed infrastructure, blockchain networks, and the tooling around them. 17 years across high-load ad systems, CDN, cloud, and blockchain.
+I build production systems in Rust and on-chain — distributed infrastructure, blockchain networks, and the tooling around them. 15+ years across high-load ad systems, CDN, cloud, and blockchain.
 
 ## Projects
 
-- **open-source-tradingview** — self-hosted TradingView alternative with Pine Script, order flow, and Rust/WASM charts. Start here if you want a free charting terminal.
-- **dot.agents** — my agent skills collection for Claude Code / Codex (DevOps, harness engineering, PAUL workflow).
+- **vtradingview** — hosted TradeX on Rust: Axum server, Google sign-in, multi-user workspaces, Tauri 2 desktop app. Start here if you want a self-hosted charting terminal.
+- **open-source-tradingview** — self-hosted TradingView alternative with Pine Script, order flow, and Rust/WASM charts.
+- **rwa** — infrastructure for issuing, custodying, and servicing tokenized urban & infrastructure bonds on Stellar Soroban.
+- **WeChain** — private blockchain Layer 1 for the AN PHÚ holding ecosystem: shared settlement and asset tokenization on a private Stellar network.
 - **HotCarMint** — vehicle NFT tokenization on Base L2 with atomic-swap smart contracts.
+- **dot.agents** — my agent skills collection for Claude Code / Codex (DevOps, harness engineering, PAUL workflow).
 - **MassbitRoute** — decentralized blockchain distribution network (BDN) with global optimized servers.
 
 ## Contact
@@ -18,4 +21,8 @@ I build production systems in Rust and on-chain — distributed infrastructure, 
 - LinkedIn: [linkedin.com/in/baysao](https://linkedin.com/in/baysao)
 - Twitter: [@baysao](https://twitter.com/baysao)
 
-Open to senior systems / infra / blockchain roles and consulting. Reach out by email.
+Open to senior fullstack / systems / infra / blockchain roles and consulting. Reach out by email.
+
+Commercial engagements run through @solabit; the open-source repos here are maintained in spare time.
+
+<!-- owner: Victor Tran | review triggers: launch, talk, funding round, major release, role change, job search -->
