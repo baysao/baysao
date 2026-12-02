@@ -1,27 +1,31 @@
 # Victor Tran
 
-Senior Fullstack Engineer: high-availability infra, blockchain Layer 2, AI agent tooling.
+I build and lead teams behind national-scale traffic: a 500 Gbps telco CDN, 150M ad impressions a day, and VNG Cloud's DNS, database and CDN services.
 
-I build production systems in Rust and on-chain — distributed infrastructure, blockchain networks, and the tooling around them. 15+ years across high-load ad systems, CDN, cloud, and blockchain.
+17 years in high-traffic distributed systems, CDN and data platforms, based in Ho Chi Minh City. Full CV: [baysao.github.io](https://baysao.github.io) ([PDF](https://baysao.github.io/assets/Victor_Tran_CV.pdf)).
 
-## Projects
-- **vComex** - FCom Commodity Derivatives Trading Platform — next-gen trading platform connecting to Vietnam Commodity Exchange (MXV): sub-5ms order matching, real-time risk control, and full brokerage/accounting management.
-- **vtradingview** — hosted TradeX on Rust: Axum server, Google sign-in, multi-user workspaces, Tauri 2 desktop app. Start here if you want a self-hosted charting terminal.
-- **rwa** — infrastructure for issuing, custodying, and servicing tokenized urban & infrastructure bonds on Stellar Soroban.
-- **WeChain** — private blockchain Layer 1 for the AN PHÚ holding ecosystem: shared settlement and asset tokenization on a private Stellar network.
-- **HotCarMint** — vehicle NFT tokenization on Base L2 with atomic-swap smart contracts.
-- **dot.agents** — my agent skills collection for Claude Code / Codex (DevOps, harness engineering, PAUL workflow).
-- **MassbitRoute** — decentralized blockchain distribution network (BDN) with global optimized servers.
+## Work that carried real traffic
+
+- **[MassbitRoute](https://github.com/massbitprotocol/massbitroute_gbc)** (Codelight, 2021 - 2023): a decentralized blockchain distribution network routing RPC traffic through servers in 3 regions. I owned the product, led 8 engineers, and am the top committer to its [core API](https://github.com/massbitprotocol/massbitroute_gbc) and [monitoring](https://github.com/massbitprotocol/massbitroute_monitor) components.
+- **Telco CDN** (SaoBacDau, 2016 - 2019): Vietnam's largest CDN at the time, 500 Gbps, integrated with the top three carriers; P2P delivery cut CDN cost by 20%. Team of 15.
+- **vCDN, vDNS and DBaaS** (VNG Cloud, 2019 - 2021): three managed services shipped to production with a team of 8.
+- **eClick.vn** (FPT Online, 2012 - 2013): I designed the architecture and built the ad-serving backend for VnExpress and FPT Online's sites, which handled over 150M impressions a day.
+- **CDP and BI** (9Pay, 2023 - now): a single customer view across several million profiles; leading an R&D team of 10.
+
+The CDN, cloud, ad and 9Pay code is proprietary and not on GitHub. The CV has the detail.
+
+## Side projects
+
+- **[vtradingview](https://github.com/baysao/vtradingview)**: hosted, multi-user charting platform in Rust (Axum) with a Tauri 2 desktop app.
+- **[rwa](https://github.com/baysao/rwa)**: issuing and servicing tokenized infrastructure bonds on Stellar Soroban.
+- **[WeChain](https://github.com/baysao/WeChain)**: a private Stellar-based Layer 1 for shared settlement and asset tokenization.
+- **[HotCarMint](https://github.com/baysao/HotCarMint)**: vehicle NFTs on Base L2 with atomic-swap contracts.
+- **[dot.agents](https://github.com/baysao/dot.agents)**: my agent skills for Claude Code and Codex.
+
+These are maintained in spare time; commercial engagements run through [@solabit](https://github.com/solabit).
 
 ## Contact
 
-- Email: [baysao@gmail.com](mailto:baysao@gmail.com)
-- Site: [baysao.info](https://baysao.info)
-- LinkedIn: [linkedin.com/in/baysao](https://linkedin.com/in/baysao)
-- Twitter: [@baysao](https://twitter.com/baysao)
+Looking for Director of Engineering roles. Email [baysao@gmail.com](mailto:baysao@gmail.com) or message me on [LinkedIn](https://linkedin.com/in/baysao).
 
-Open to senior fullstack / systems / infra / blockchain roles and consulting. Reach out by email.
-
-Commercial engagements run through @solabit; the open-source repos here are maintained in spare time.
-
-<!-- owner: Victor Tran | review triggers: launch, talk, funding round, major release, role change, job search -->
+<!-- owner: Victor Tran | last reviewed: 2026-12-02 | review triggers: role change, job search ends, new flagship project, talk or article, CV update -->
