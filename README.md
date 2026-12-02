@@ -21,11 +21,11 @@ Solabit sells domains, hosting, VPS, business email and digital signatures, and 
 - **[vComex](https://github.com/baysao/vcomex)**: commodity derivatives trading platform for brokers on the Mercantile Exchange of Vietnam, in Go, Next.js and Flutter; measured 5,000 TPS and P99 under 5 ms on the core order path.
 - **[rwa](https://github.com/baysao/rwa)**: tokenized urban and infrastructure bonds on Stellar Soroban for the HCMC International Financial Center; live on testnet, mainnet launch in progress.
 - **[vtradingview](https://github.com/baysao/vtradingview)**: hosted, multi-user charting platform in Rust (Axum) with a Tauri 2 desktop app, live at [vtradingview.com](https://vtradingview.com/hub.html).
+- **[HotCarMint](https://github.com/baysao/HotCarMint)**: vehicle ownership tokenization for a client on Base L2: NFT, atomic-swap escrow and service-history contracts; deployed on Base Sepolia testnet.
 - **[WeChain](https://github.com/baysao/WeChain)**: a private Stellar Layer 1 for the AP Holding ecosystem; in design, no production code yet.
 
 ## Side projects
 
-- **[HotCarMint](https://github.com/baysao/HotCarMint)**: vehicle NFTs on Base L2 with atomic-swap contracts.
 - **[dot.agents](https://github.com/baysao/dot.agents)**: my agent skills for Claude Code and Codex.
 
 ## Contact
