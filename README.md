@@ -16,7 +16,7 @@ Apart from CDNv3, the code for this work (SaoBacDau, eClick, 9Pay) is proprietar
 
 ## Side projects
 
-- **[vComex](https://github.com/baysao/vcomex)**: commodity derivatives trading platform for brokers on the Mercantile Exchange of Vietnam, in Go, Next.js and Flutter; measured P99 under 5 ms on the core order path.
+- **[vComex](https://github.com/baysao/vcomex)**: commodity derivatives trading platform for brokers on the Mercantile Exchange of Vietnam, in Go, Next.js and Flutter; measured 5,000 TPS and P99 under 5 ms on the core order path.
 - **[vtradingview](https://github.com/baysao/vtradingview)**: hosted, multi-user charting platform in Rust (Axum) with a Tauri 2 desktop app.
 - **[rwa](https://github.com/baysao/rwa)**: issuing and servicing tokenized infrastructure bonds on Stellar Soroban.
 - **[WeChain](https://github.com/baysao/WeChain)**: a private Stellar-based Layer 1 for shared settlement and asset tokenization.
